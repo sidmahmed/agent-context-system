@@ -1,4 +1,4 @@
-# Greenfield Context System Guide
+# Agent Context System
 
 This template is designed for AI-assisted greenfield software projects.
 
